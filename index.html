@@ -26,3 +26,4 @@ form.addEventListener('submit',async e=>{e.preventDefault();const material=await
 lock.addEventListener('click',async()=>{await savedKey('delete').catch(()=>{});remember.checked=false;viewer.removeAttribute('srcdoc');viewer.style.display='none';lock.style.display='none';document.getElementById('gate').style.display='grid';document.body.style.overflow='';document.title='Our little adventure · Private itinerary';message.textContent='';field.value='';field.focus();});
 (async()=>{try{const material=await savedKey('get');if(material)await openItinerary(material,true);}catch(error){/* Storage unavailable; manual unlock remains available. */}})();
 </script></body></html>
+
